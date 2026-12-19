@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">微风便签</string>
+    <string name="intro">离线记录灵感 · 版本 1.0.0</string>
+    <string name="hint">写下你的便签，最多 1000 字</string>
+    <string name="save">保存便签</string>
+    <string name="clear">清空便签</string>
+    <string name="saved">便签已保存</string>
+    <string name="cleared">便签已清空</string>
+</resources>
